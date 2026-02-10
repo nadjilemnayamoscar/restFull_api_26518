@@ -1,0 +1,19 @@
+# Maven / Java
+target/
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Postman / Frontend junk
+node_modules/
+
+# Environment
+.env
